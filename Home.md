@@ -8,7 +8,7 @@ This workaround is from Ken (Macports)
 - Macports installation
 
 ```
-port install git
+sudo port install git
 git clone --depth 1 --branch v2.8.0 https://github.com/macports/macports-base.git
 cd macports-base
 export PATH=/bin:/sbin:/usr/bin:/usr/sbin
