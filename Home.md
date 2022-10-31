@@ -1,9 +1,9 @@
-### Fix download issues on legacy macOS
+### Fixing download issues
 
 Older versions of macOS will have problems downloading from many places so we need a way to workaround this.\
-This working around is from Ken (a member of Macports)
+This workaround is from Ken (Macports)
 
-## This requirements;
+## Requirements;
 - Xcode Command Line Tools
 - Macports installation
 
@@ -24,12 +24,13 @@ make
 sudo make install
 ```
 
-## Updating `bootstrap`
+## Updating the `bootstrap`
 
-Occasionally this `bootstrap` macports should be updated.
+Occasionally this `bootstrap` Macports install should be updated.
+
 ```
 sudo /opt/bootstrap/bin/port -v selfupdate
 sudo /opt/bootstrap/bin/port upgrade outdated
 ```
 
-Once a new version of macports is released run the above steps again as macports upgrades won't `--with-curlprefix`
+Once a new version of Macports is released run the above steps again as Macports upgrades won't respect `--with-curlprefix`
