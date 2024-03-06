@@ -19,7 +19,7 @@ sudo make install
 sudo $MP_PREFIX/bin/port -v selfupdate
 sudo $MP_PREFIX/bin/port install curl
 git clean -fx
-./configure --with-curlprefix=$MP_PREFIX
+./configure --with-curlprefix=$MP_PREFIX --prefix=/opt/local
 make
 sudo make install
 ```
