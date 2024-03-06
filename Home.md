@@ -3,7 +3,9 @@
 Older versions of macOS will have problems downloading from many places so we need a way to workaround this.\
 This workaround is from Ken (Macports)
 
-## Requirements;
+<br>
+
+## Requirements
 - Xcode Command Line Tools
 - Macports installation
 
@@ -23,6 +25,8 @@ git clean -fx
 make
 sudo make install
 ```
+
+<br>
 
 ## Updating the `bootstrap`
 
