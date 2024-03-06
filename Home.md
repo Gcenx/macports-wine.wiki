@@ -9,7 +9,7 @@ This workaround is from Ken (Macports)
 
 ```
 sudo port install git
-git clone --depth 1 --branch v2.8.0 https://github.com/macports/macports-base.git
+git clone --depth 1 --branch v2.9.1 https://github.com/macports/macports-base.git
 cd macports-base
 export PATH=/bin:/sbin:/usr/bin:/usr/sbin
 export MP_PREFIX=/opt/bootstrap
