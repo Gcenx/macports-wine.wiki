@@ -16,10 +16,10 @@ export MP_PREFIX=/opt/bootstrap
 ./configure --prefix=$MP_PREFIX --with-applications-dir=$MP_PREFIX/Applications --without-startupitems
 make
 sudo make install
-sudo /opt/bootstrap/bin/port -v selfupdate
-sudo /opt/bootstrap/bin/port install curl
+sudo $MP_PREFIX/bin/port -v selfupdate
+sudo $MP_PREFIX/bin/port install curl
 git clean -fx
-./configure --with-curlprefix=/opt/bootstrap
+./configure --with-curlprefix=$MP_PREFIX
 make
 sudo make install
 ```
